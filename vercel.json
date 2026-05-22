@@ -1,0 +1,8 @@
+{
+  "buildCommand": "echo 'Build complete'",
+  "installCommand": "echo 'No build required'",
+  "outputDirectory": "./",
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
